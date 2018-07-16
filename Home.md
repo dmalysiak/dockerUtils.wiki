@@ -48,5 +48,5 @@ Additionally one can utilize the Matlab/Octave script [plotScalarResource.m](htt
 >A total of 0.432824% of the available resource was used during the recording period.
 
 Furthermore it will plot the data's variance, mean and history over time. 
-![](https://github.com/dmalysiak/dockerUtils/tree/master/docs/images/plots.png)
+![](https://github.com/dmalysiak/dockerUtils/blob/master/docs/images/plots.png)
 The last two function parameters `plotScalarResource(...,A,B)` represent subsample factors for the x- and y-labels (i.e. service-names and time values) of the mentioned plots. A higher number will decrease the amount of labels along the corresponding axis.
