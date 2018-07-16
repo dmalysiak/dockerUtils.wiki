@@ -1,4 +1,4 @@
-## Logging docker stats
+## Logging Docker and System Statistics
 In order to get a better understanding of docker resource usage one can use the scripts [docker_stats.sh](https://github.com/dmalysiak/dockerUtils/tree/master/Logging/docker_stats.sh) and [memory_stats.sh](https://github.com/dmalysiak/dockerUtils/tree/master/Logging/memory_stats.sh). These minimal invasive scripts will catch the output of 'docker stats' and 'free' respectively.
 Both script can be installed e.g. via cron:
 * Copy the script to the 'ubuntu' users' home directory.
